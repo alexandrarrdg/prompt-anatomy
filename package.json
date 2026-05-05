@@ -1,0 +1,13 @@
+{
+  "name": "prompt-anatomy",
+  "version": "1.0.0",
+  "description": "Herramienta pedagógica para auditar prompts y aprender la anatomía de un buen prompt. Máster en IA Generativa.",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
